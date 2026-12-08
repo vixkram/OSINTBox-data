@@ -5514,12 +5514,9 @@
     "category": "DOMAIN / IP / DNS",
     "tools": [
       {
-        "name": "domainbigdata",
-        "url": "https://domainbigdata.com/"
-      },
-      {
-        "name": "Domain Codex",
-        "url": "https://www.domaincodex.com/search.php"
+        "name": "NetAPI Domain Lookup",
+        "url": "https://netapi.com/lookup-domain/",
+        "description": "Registrar, registration and expiry dates, DNS provider, hosting, domains on the same IP and compromised status of a domain."
       },
       {
         "name": "dnslytics",
@@ -5608,10 +5605,6 @@
         "url": "https://osint.sh/nmap/"
       },
       {
-        "name": "Nmap Checker Tool",
-        "url": "https://shadowcrypt.net/tools/nmap"
-      },
-      {
         "name": "Free online network tools",
         "url": "https://centralops.net/co/"
       },
@@ -5648,8 +5641,9 @@
         "url": "https://www.similarweb.com/"
       },
       {
-        "name": "Alexa",
-        "url": "https://www.alexa.com/siteinfo"
+        "name": "NetAPI Top 1M",
+        "url": "https://netapi.com/top-1-mln-websites/",
+        "description": "Daily ranking of the 1,000,000 most popular websites, built from Majestic, Cisco Umbrella and the Chrome UX Report."
       },
       {
         "name": "Website Information",
@@ -5704,16 +5698,8 @@
         "url": "https://www.iana.org/domains/root/db"
       },
       {
-        "name": "Punkspider",
-        "url": "https://punkspider.org/"
-      },
-      {
         "name": "metabigor",
         "url": "https://github.com/j3ssie/metabigor"
-      },
-      {
-        "name": "Spyse",
-        "url": "https://spyse.com/"
       },
       {
         "name": "Netlas.io",
@@ -5721,7 +5707,7 @@
       },
       {
         "name": "dnstwist",
-        "url": "https://github.com/dnstwist/dnstwist",
+        "url": "https://github.com/elceef/dnstwist",
         "description": "Domain permutation engine to spot typosquats, phishing hosts, and brand impersonations."
       },
       {
