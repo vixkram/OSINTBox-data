@@ -2644,6 +2644,11 @@
     "category": "USERNAME",
     "tools": [
       {
+        "name": "MyOSINT",
+        "url": "https://www.myosintapp.com/username-checker.html",
+        "description": "Check a handle across public platforms in your browser and open candidate profiles at the original source."
+      },
+      {
         "name": "WhatsMyName Web",
         "url": "https://whatsmyname.app/"
       },
