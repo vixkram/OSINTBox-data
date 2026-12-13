@@ -2637,6 +2637,11 @@
       {
         "name": "ZoomInfo's database",
         "url": "https://www.zoominfo.com/s/search"
+      },
+      {
+        "name": "Proofile",
+        "url": "https://proofile.ai/",
+        "description": "AI-assisted public-records, username, and social profile OSINT dossier generator (free preview)"
       }
     ]
   },
@@ -7084,6 +7089,11 @@
       {
         "name": "Influence Explorer (Contracts US & Aus)",
         "url": "https://techinquiry.org/explorer"
+      },
+      {
+        "name": "Proofile Business Due Diligence",
+        "url": "https://proofile.ai/diligence",
+        "description": "Automated corporate registry, litigation, lien, and executive OSINT due diligence dossiers"
       }
     ]
   },
